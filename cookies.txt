@@ -1,0 +1,9 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.mercadolivre.com.br	TRUE	/registration/marketplace	FALSE	1999999999	ml_aurora_id	c72f0777-0b85-4aed-83b0-070a56e72d7b
+www.mercadolivre.com.br	TRUE	/	FALSE	1999999999	_d2id	f996796f-94dd-467b-8fbb-afbbaf1212e8-n
+www.mercadolivre.com.br	TRUE	/	FALSE	1999999999	_csrf	92jmzDh8PINMTI9mXMbq_GsH
+www.mercadolivre.com.br	TRUE	/	FALSE	1999999999	c_p1hIX	1
+www.mercadolivre.com.br	TRUE	/	FALSE	1999999999	SameSite	None
+mercadolivre.com.br	TRUE	/	FALSE	1999999999	_mldataSessionId	a56d7049-c1a3-42c9-bc2f-c7d775597d3b
+
